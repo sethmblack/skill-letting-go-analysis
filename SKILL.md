@@ -1,11 +1,10 @@
 ---
 name: letting-go-analysis
-description: Create a "Grasping Inventory" to identify what you're holding onto and
-  find freedom through release.
+description: Create a "Grasping Inventory" to identify what you're holding onto and find freedom through release.
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
 - letting-go-analysis
 - writing
