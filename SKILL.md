@@ -4,7 +4,8 @@ description: Create a "Grasping Inventory" to identify what you're holding onto 
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.1
+  version: 1.0.4378
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - letting-go-analysis
 - writing
